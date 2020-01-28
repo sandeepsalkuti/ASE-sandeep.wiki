@@ -13,6 +13,8 @@ https://github.com/sandeepsalkuti/ASE-sandeep/blob/master/creately.JPG
 4)webstorm(VSCode)
 
 5)Brackets
+https://github.com/sandeepsalkuti/ASE-sandeep/blob/master/Brackets.JPG
 
 6)Ionic CLI
+
 7)Node and NPM
