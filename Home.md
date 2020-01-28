@@ -2,3 +2,12 @@ Welcome to the ASE-sandeep wiki!
 
 1)GithubDesktop
 https://github.com/sandeepsalkuti/ASE-sandeep/blob/master/github%20desktop.JPG
+GitBash
+https://github.com/sandeepsalkuti/ASE-sandeep/blob/master/gitbash.JPG
+2)Zenhub plugin
+
+3)Creately account
+4)webstorm(VSCode)
+5)Brackets
+6)Ionic CLI
+7)Node and NPM
