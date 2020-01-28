@@ -8,8 +8,11 @@ https://github.com/sandeepsalkuti/ASE-sandeep/blob/master/gitbash.JPG
 https://github.com/sandeepsalkuti/ASE-sandeep/blob/master/Zenhub.JPG
 
 3)Creately account
+https://github.com/sandeepsalkuti/ASE-sandeep/blob/master/creately.JPG
 
 4)webstorm(VSCode)
+
 5)Brackets
+
 6)Ionic CLI
 7)Node and NPM
