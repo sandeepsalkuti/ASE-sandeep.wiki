@@ -18,5 +18,7 @@ https://github.com/sandeepsalkuti/ASE-sandeep/blob/master/Brackets.JPG
 6)Ionic CLI
 https://github.com/sandeepsalkuti/ASE-sandeep/blob/master/ionic.JPG
 
-7)Node and NPM
+7)NodeJS
 https://github.com/sandeepsalkuti/ASE-sandeep/blob/master/nodejs.JPG
+NPM
+https://github.com/sandeepsalkuti/ASE-sandeep/blob/master/npm.JPG
